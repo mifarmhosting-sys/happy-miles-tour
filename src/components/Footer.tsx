@@ -147,9 +147,9 @@ export function Footer() {
                 {[
                   { label: "Home", to: "/" },
                   { label: "Hotels", to: "/hotels" },
-                  { label: "Flights", to: "/flights" },
-                  { label: "Trains", to: "/trains" },
-                  { label: "Forex", to: "/forex" },
+                  { label: "Resort", to: "/hotels" },
+                  { label: "Cottage", to: "/hotels" },
+                  { label: "Villa", to: "/hotels" },
                   { label: "Gallery", to: "/gallery" },
                   { label: "About Us", to: "/about" },
                   { label: "Contact Us", to: "/contact" },

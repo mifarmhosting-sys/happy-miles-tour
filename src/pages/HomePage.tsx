@@ -6,18 +6,17 @@ import { testimonials, tours } from "@/data/tours";
 import { Link } from "@tanstack/react-router";
 import {
   ArrowRight,
+  Building2,
   ChevronDown,
-  CreditCard,
+  Home,
   Hotel,
   MapPin,
   Mountain,
   Palmtree,
-  Plane,
   Shield,
   Star,
   Sun,
   Tag,
-  Train,
   Trophy,
   Users,
   Waves,
@@ -32,22 +31,22 @@ const services = [
     href: "/hotels",
   },
   {
-    icon: Plane,
-    title: "Flights",
-    description: "Best fares domestic & international",
-    href: "/flights",
+    icon: Palmtree,
+    title: "Resort",
+    description: "Scenic luxury resorts & retreats",
+    href: "/hotels",
   },
   {
-    icon: Train,
-    title: "Trains",
-    description: "Hassle-free train bookings",
-    href: "/trains",
+    icon: Home,
+    title: "Cottage",
+    description: "Cozy nature & hillside cottages",
+    href: "/hotels",
   },
   {
-    icon: CreditCard,
-    title: "Forex",
-    description: "Competitive currency exchange",
-    href: "/forex",
+    icon: Building2,
+    title: "Villa",
+    description: "Private villas for family & groups",
+    href: "/hotels",
   },
 ];
 
@@ -400,8 +399,8 @@ export default function HomePage() {
               Everything You Need to Travel
             </h2>
             <p className="text-muted-foreground max-w-xl mx-auto">
-              From flights and hotels to foreign exchange, we handle every
-              detail of your journey.
+              From hotels and resorts to cozy cottages and private villas, we
+              handle every detail of your stay.
             </p>
             {/* Colorful decorative accent line */}
             <div className="flex justify-center gap-1.5 mt-5">
